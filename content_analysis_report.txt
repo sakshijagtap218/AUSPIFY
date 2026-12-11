@@ -1,0 +1,20 @@
+
+NETFLIX CONTENT TYPE ANALYSIS REPORT
+====================================
+
+Total Content: 8790
+
+Movies: 6126 (69.69%)
+
+TV Shows: 2664 (30.31%)
+
+CONTENT COMPARISON:
+Movies are more available than TV Shows.
+
+KEY FINDINGS:
+1. Movies represent 69.69% of total content.
+2. TV Shows represent 30.31% of total content.
+3. Movies dominate Netflix content.
+
+CONCLUSION:
+Netflix has more Movies than TV Shows.
